@@ -1,16 +1,12 @@
 # PQN
 
+A minimal, clean implementation of PQN deep reinforcement learning algorithm.
+
 <div align="center">
     <img src="https://raw.githubusercontent.com/tahashieenavaz/pqn/main/images/pqn.png" width="95%" align="center" />
 </div>
 
-An custom implementation of PQN deep reinforcement learning algorithm.
 
-## Installation
-
-```bash
-pip install pqn
-```
 
 ## Usage
 
@@ -23,6 +19,14 @@ agent.log(directory="results")
 agent.save(directory="models")
 ```
 
+### Installation
+
+Use PyPI:
+
+```bash
+pip install pqn
+```
+
 ## Abstract
 
 Q-learning played a foundational role in the field reinforcement learning (RL).  However, TD algorithms with off-policy data, such as Q-learning, or nonlinear function approximation like deep neural networks require several additional tricks to stabilise training, primarily a large replay buffer and target networks.
@@ -32,7 +36,7 @@ Unfortunately, the delayed updating of frozen network parameters in the target n
 Empirically, we find that online, parallelised sampling enabled by vectorised environments stabilises training without the need for a large replay buffer. Motivated by these findings, we propose PQN, our simplified deep online Q-Learning algorithm. Surprisingly, this simple algorithm is competitive with more complex methods like: Rainbow in Atari, PPO-RNN in Craftax, QMix in Smax, and can be up to 50x faster than traditional DQN without sacrificing sample efficiency. In an era where PPO has become the go-to RL algorithm, PQN reestablishes off-policy Q-learning as a viable alternative.
 
 
-# Citation
+# Reference
 
 ```bibtex
 @misc{2407.04811,
